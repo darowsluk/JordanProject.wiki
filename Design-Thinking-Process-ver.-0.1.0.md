@@ -67,3 +67,11 @@ d. Feedback loop (establish user contacts)
 * Beta program in Google Play Store
 * Personal contacts
 * In-app "feedback" form / button
+
+## 2. Design diagram
+
+## 3. Wireframe
+
+# 5. Testing
+
+### User feedback
