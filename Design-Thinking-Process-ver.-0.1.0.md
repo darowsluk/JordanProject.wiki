@@ -1,6 +1,6 @@
 # 1. Empathize
 
-### The first step is to understand the users' needs:
+### Users' needs:
 
 > 1. I know I should seriously plan my spiritual life, but I don't know where to start.
 > 2. I often want to start planning my spiritual life, but quickly loose motivation.
