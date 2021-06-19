@@ -1,9 +1,11 @@
 # Welcome to the JordanProject wiki!
 
-This project follows the Design Thinking process to quickly iterate through the following cycle:
+## Blessed Father Francis Mary of the Cross Jordan
+The inspiration for this project comes from a catholic priest, beatified 15th of May, 2021 in Rome, founder of the Society of the Divine Savior. Blessed Father Francis wrote to himself in his spiritual diary:
+> "As long as I live on this world, even if there is only one person who doesn't know and love God, do not rest."
 
-1. Empathy
-2. Define
-3. Ideate
-4. Prototype
-5. Test
+## General Goal:
+The goal of this project is to help all people to grow in their knowledge and love towards God, so that they may attain eternal life (John 17,3).
+
+## Mission:
+To create tools for guiding, motivating, facilitating continual growth of spiritual life for all people.
