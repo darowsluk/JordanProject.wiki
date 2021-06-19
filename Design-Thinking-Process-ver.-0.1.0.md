@@ -1,4 +1,4 @@
-# 1. Emphasize
+# 1. Empathize
 
 ### The first step is to understand the users' needs:
 
