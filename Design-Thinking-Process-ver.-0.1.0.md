@@ -40,7 +40,10 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 > * simple, easy to organize
 
 > h. automatically propose new content / challenges
-> personalized, continuous growth
+> * personalized, continuous growth
+
+> i. schedule options for tasks
+> * personalized
 
 # 4. Prototype
 
