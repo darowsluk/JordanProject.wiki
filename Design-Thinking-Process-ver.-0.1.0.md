@@ -45,14 +45,18 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 
 1. Basic MVP (Minimum Viable Product)
 
-a. Value to attract early adopters - features):
+a. Value to attract early adopters - features:
 * saint picture with prayer
-* dashboard
+* progress-tracking dashboard
 * "TODO" like interface
-b. Value to retain users - 
+
+b. Value to retain users - growing quality content:
+* basic list of dynamic spiritual content
+
 c. Viability (business case):
 * free product / open source / amateur
 * future donations / sponsors / content providers (CFD)
+
 d. Feedback loop (establish user contacts)
 * Beta program in Google Play Store
 * Personal contacts
