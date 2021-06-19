@@ -1,6 +1,6 @@
 # Welcome to the JordanProject wiki!
 
-
+![Blessed Father Francis Jordan](https://github.com/darowsluk/JordanProject/blob/main/Jordan_link.jpg)
 
 ## Blessed Father Francis Mary of the Cross Jordan
 The inspiration for this project comes from a catholic priest, beatified 15th of May, 2021 in Rome, founder of the Society of the Divine Savior. Blessed Father Francis wrote to himself in his spiritual diary:
