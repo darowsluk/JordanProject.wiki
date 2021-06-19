@@ -72,6 +72,8 @@ d. Feedback loop (establish user contacts)
 
 ## 3. Wireframe
 
+[Figma prototype](https://www.figma.com/file/7Zf5hZsmq5yuXOutx3sixC/Material-Baseline-Design-Kit-Community?node-id=1%3A5814)
+
 # 5. Testing
 
 ### User feedback
