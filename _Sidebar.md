@@ -1,4 +1,0 @@
-Sidebar:
-
-<Design>
-<Tools>
