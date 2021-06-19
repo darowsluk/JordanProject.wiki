@@ -70,9 +70,9 @@ d. Feedback loop (establish user contacts)
 
 ## 2. Design diagram
 
-## 3. Wireframe
+## 3. UX prototype
 
-[Figma prototype](https://www.figma.com/proto/7Zf5hZsmq5yuXOutx3sixC/Material-Baseline-Design-Kit-Community?node-id=2%3A1091&scaling=scale-down&page-id=1%3A5814)
+[Figma prototype](https://www.figma.com/proto/7Zf5hZsmq5yuXOutx3sixC/Material-Baseline-Design-Kit-Community?node-id=2%3A1091&scaling=scale-down&page-id=1%3A5814) - work in progress
 
 # 5. Testing
 
