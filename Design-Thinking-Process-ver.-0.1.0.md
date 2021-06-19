@@ -46,7 +46,7 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 
 ### Solution designs:
 
-1. Basic MVP (Minimum Viable Product)
+## 1. Basic MVP (Minimum Viable Product)
 
 a. Value to attract early adopters - features:
 * saint picture with prayer
