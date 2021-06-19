@@ -11,5 +11,18 @@
 
 ### Problem statement:
 
-> Create a simple, personalized tool to guide, motivate, and help users continually grow in their relationship with God.
+> Create a **simple**, **personalized **tool to **guide**, **motivate**, and help users **continually grow** in their relationship with God.
 
+# 3. Ideate
+
+### Generate solutions:
+
+1. Phone app with the following features:
+> a. "TODO" like interface for planning daily spiritual routine
+> * simple, personalized
+> b. quick access to the library of spiritual resources (text, audio, video)
+> * continuous growth
+> c. progress-tracking interface (dashboard)
+> * motivation
+> d. library of dynamic spiritual paths to choose from
+> * guide
