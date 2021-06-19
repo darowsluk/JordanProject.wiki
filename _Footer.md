@@ -1,1 +1,1 @@
-(c) Copyright 2021 by Łukasz Darowski SDS
+© 2021 by Łukasz Darowski SDS
