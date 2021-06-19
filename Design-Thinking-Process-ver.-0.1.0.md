@@ -39,6 +39,9 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 > g. calendar view support
 > * simple, easy to organize
 
+> h. automatically propose new content / challenges
+> personalized, continuous growth
+
 # 4. Prototype
 
 ### Solution designs:
