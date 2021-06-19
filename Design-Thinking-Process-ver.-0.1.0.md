@@ -11,7 +11,7 @@
 
 ### Problem statement:
 
-Create a **simple**, **personalized** **tool** to **guide**, **motivate**, and help users **continually grow** in their relationship with God.
+Create a **widely available**, **simple**, **personalized** and **attractive** **tool** to **guide**, **motivate**, and help users **continually grow** in their relationship with God.
 
 # 3. Ideate
 
@@ -29,3 +29,14 @@ Create a **simple**, **personalized** **tool** to **guide**, **motivate**, and h
 
 > d. library of dynamic spiritual paths to choose from
 > * guide
+
+> e. saint picture with simple prayer
+> * attractive, personalized, spiritual help
+
+> f. multilingual support (English, Polish)
+> * widely available
+
+# 4. Prototype
+
+### Solution designs:
+
