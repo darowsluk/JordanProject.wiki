@@ -66,3 +66,4 @@ c. Viability (business case):
 d. Feedback loop (establish user contacts)
 * Beta program in Google Play Store
 * Personal contacts
+* In-app "feedback" form / button
