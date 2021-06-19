@@ -36,6 +36,9 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 > f. multilingual support (English, Polish)
 > * widely available
 
+> g. calendar view support
+> * simple, easy to organize
+
 # 4. Prototype
 
 ### Solution designs:
