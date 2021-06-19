@@ -43,3 +43,10 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 
 ### Solution designs:
 
+1. Basic MVP (Minimum Viable Product)
+
+a. Features:
+* saint picture with prayer
+* dashboard
+* "TODO" like interface
+
