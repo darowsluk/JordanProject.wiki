@@ -11,5 +11,5 @@
 
 ### Problem statement:
 
-> 
+> Create a simple, personalized tool to guide, motivate, and help users continually grow in their relationship with God.
 
