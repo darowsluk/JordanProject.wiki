@@ -1,5 +1,3 @@
-# Planning
-
 ## Use cases for initial version:
 1. As a phone app user I can select and preview a patron saint to help me on my spiritual journey.
 2. I preview and select a plan (list of reminder tasks - plan items) to help me grow on my road to heaven.
