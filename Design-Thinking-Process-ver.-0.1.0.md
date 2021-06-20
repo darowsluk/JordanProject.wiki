@@ -45,6 +45,9 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 > i. schedule options for tasks
 > * personalized
 
+> j. settings (end of day, ...)
+> * personalized
+
 # 4. Prototype
 
 ### Solution designs:
@@ -76,4 +79,19 @@ d. Feedback loop (establish user contacts)
 
 # 5. Testing
 
-### User feedback
+### User groups
+
+## 1. SDS (Jordan)
+a. All interested - beginners
+b. Salvatorian Youth (WMS, RMS, SOP)
+c. Salvatorian Laity
+d. Salvatorian Clerics
+e. Salvatorian Brothers and Sisters
+f. Salvatorian Priests
+
+## 2. "Tak na serio" - continuous marriage formation
+a. Husbands
+b. Wives
+
+## 3. General
+a. Working adults (USA)
