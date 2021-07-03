@@ -1,6 +1,6 @@
 # Welcome to the JordanProject wiki!
 
-![build badge](https://api.codemagic.io/apps/60e087c219e6aa27af00a4e1/60e087c219e6aa27af00a4e0/status_badge.svg)
+[![Codemagic build status](https://api.codemagic.io/apps/60e087c219e6aa27af00a4e1/60e087c219e6aa27af00a4e0/status_badge.svg)](https://codemagic.io/apps/60e087c219e6aa27af00a4e1/60e087c219e6aa27af00a4e0/latest_build)
 
 ![Blessed Father Francis Jordan](https://github.com/darowsluk/JordanProject/blob/main/Jordan_link.jpg)
 
