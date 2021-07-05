@@ -48,6 +48,9 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 > j. settings (end of day, ...)
 > * personalized
 
+> k. reminders
+> * motivation
+
 # 4. Prototype
 
 ### Solution designs:
