@@ -51,6 +51,9 @@ Create a **widely available**, **simple**, **personalized** and **attractive** *
 > k. reminders
 > * motivation
 
+> l. new content notifications
+> * growth
+
 # 4. Prototype
 
 ### Solution designs:
